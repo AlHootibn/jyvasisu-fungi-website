@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { HashRouter, Routes, Route } from 'react-router-dom'
 import { LanguageProvider } from './context/LanguageContext'
 import { DataProvider } from './context/DataContext'
 import Nav from './components/Nav'
@@ -17,7 +17,7 @@ export default function App() {
   return (
     <LanguageProvider>
       <DataProvider>
-        <BrowserRouter basename="/jyvasisu-fungi-website">
+        <HashRouter>
           <Nav />
           <main>
             <Routes>
@@ -33,7 +33,7 @@ export default function App() {
             </Routes>
           </main>
           <Footer />
-        </BrowserRouter>
+        </HashRouter>
       </DataProvider>
     </LanguageProvider>
   )
