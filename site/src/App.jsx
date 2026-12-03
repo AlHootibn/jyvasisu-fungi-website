@@ -17,23 +17,23 @@ export default function App() {
   return (
     <LanguageProvider>
       <DataProvider>
-      <BrowserRouter>
-        <Nav />
-        <main>
-          <Routes>
-            <Route path="/" element={<Home />} />
-            <Route path="/varieties" element={<Varieties />} />
-            <Route path="/sustainability" element={<Sustainability />} />
-            <Route path="/where-to-buy" element={<WhereToBuy />} />
-            <Route path="/contact" element={<Contact />} />
-          <Route path="/recipes" element={<Recipes />} />
-          <Route path="/order" element={<Order />} />
-          <Route path="/blog" element={<Blog />} />
-          <Route path="/blog/:slug" element={<BlogPost />} />
-          </Routes>
-        </main>
-        <Footer />
-      </BrowserRouter>
+        <BrowserRouter basename="/jyvasisu-fungi-website">
+          <Nav />
+          <main>
+            <Routes>
+              <Route path="/" element={<Home />} />
+              <Route path="/varieties" element={<Varieties />} />
+              <Route path="/sustainability" element={<Sustainability />} />
+              <Route path="/where-to-buy" element={<WhereToBuy />} />
+              <Route path="/contact" element={<Contact />} />
+              <Route path="/recipes" element={<Recipes />} />
+              <Route path="/order" element={<Order />} />
+              <Route path="/blog" element={<Blog />} />
+              <Route path="/blog/:slug" element={<BlogPost />} />
+            </Routes>
+          </main>
+          <Footer />
+        </BrowserRouter>
       </DataProvider>
     </LanguageProvider>
   )
